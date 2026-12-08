@@ -1,6 +1,6 @@
 ---
 title: "System Identification for Systems Biology"
-excerpt: "Framework for treatment regimen personalization based on model predictive control"
+excerpt: "Non-linear system identification methodology with applications to biolocial systems"
 sidebar:
     - title: "Type"
       text: "Postdoc project"
